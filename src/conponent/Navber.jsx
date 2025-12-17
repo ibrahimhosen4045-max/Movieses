@@ -11,7 +11,7 @@ export default function Navber() {
     )
   return (
     <>
-    <div className="navbar  shadow-sm bg-black/40 backdrop-blur-md text-white fixed top-0 left-0 right-0 z-1000">
+    <div className="navbar  shadow-sm bg-black/40 backdrop-blur-md text-white fixed top-0 left-0 right-0 z-1000 font-montserrat">
         <div className=' w-full sm:w-11/12 lg:w-11/12 mx-auto flex items-center justify-between'>
             <div className="navbar-start">
             <div className="dropdown">
@@ -25,7 +25,7 @@ export default function Navber() {
             </ul>
             </div>
             <div className='flex items-center gap-10'>
-                <a className=" text-xl">DRAMATIC</a>
+                <a className=" text-2xl font-griffy text-yellow-500">DRAMATIC</a>
                 <div className="navbar-center hidden lg:flex">
             <ul className="flex gap-6 ">
             {link}
@@ -48,7 +48,10 @@ export default function Navber() {
             <path d="m21 21-4.3-4.3"></path>
             </g>
         </svg>
-        <input type="search" required placeholder="Search" className=' bg-transparent outline-none text-sm text-white placeholder-white/60 w-24 md:w-40'/>
+        <input 
+        type="search" 
+        required placeholder="Search" 
+        className=' bg-transparent outline-none text-sm text-white placeholder-white/60 w-24 md:w-40'/>
         </label>
         <div className="avatar">
         <div className="ring-[#facc15] ring-offset-black/40  rounded-full ring-2 ring-offset-2 w-7 md:w-8 lg:w-9">
