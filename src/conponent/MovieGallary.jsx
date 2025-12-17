@@ -11,7 +11,7 @@ export default function MovieGallary() {
     const [showAll, setShowAll] = useState(false);
 
     useEffect(()=>{
-        fetch('Movies.json')
+        fetch('/Movies.json')
         .then(res => res.json())
         .then(data => setMovies(data))
         .catch((error)=>{
